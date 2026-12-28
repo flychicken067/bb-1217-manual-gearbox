@@ -1,0 +1,10 @@
+﻿parameter,value,说明
+gravity_z,-30.0,场景单位/s²；1 单位=40 mm，数值为慢动作观感而设，不是真实重力
+unit_scale_length_m,0.04,1 单位对应的米数
+substeps_per_frame,30,
+solver_iterations,30,
+time_scale,1.0,
+cache_start,1,
+cache_end,720,
+cache_is_baked,True,缓存已烘焙并存于 .blend 内
+fluid,未使用,本片没有流体

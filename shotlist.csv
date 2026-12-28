@@ -1,0 +1,7 @@
+﻿shot,marker,镜头,机构动作,start_frame,end_frame,frames,seconds,camera,lens_mm,render_folder
+S01,S01_exterior_cutaway,外观环绕并剖开外壳,螺栓松脱落入托盘，前半壳移开,1,120,120,5.0,CAM_S01,36.0,04_render/S01_exterior_cutaway/
+S02,S02_three_shafts,三轴布局全景,空挡：输入轴、中间轴转动，输出轴静止,121,216,96,4.0,CAM_S02,40.0,04_render/S02_three_shafts/
+S03,S03_first_gear_mesh,一挡啮合近景,滑套挂入一挡，输出轴开始转动,217,348,132,5.5,CAM_S03,50.0,04_render/S03_first_gear_mesh/
+S04,S04_fork_and_sleeve,拨叉推动滑套特写,退一挡、同步、挂二挡,349,456,108,4.5,CAM_S04,48.0,04_render/S04_fork_and_sleeve/
+S05,S05_second_to_third_path,二挡到三挡的动力路径,二挡经中间轴传力，三挡直连,457,612,156,6.5,CAM_S05,42.0,04_render/S05_second_to_third_path/
+S06,S06_neutral_pullback,回空挡并拉远收尾,退出三挡，输出轴停止，镜头拉远,613,720,108,4.5,CAM_S06,36.0,04_render/S06_neutral_pullback/

@@ -1,0 +1,4 @@
+本片按镜头顺序直接拼接，没有 AE 或达芬奇工程。
+make_outputs.py：由 04_render 生成成片、小样和联系表。
+frames.txt：成片的逐帧顺序表。
+strip_png_paths.py：去掉 PNG 里的本机路径，不改动像素。

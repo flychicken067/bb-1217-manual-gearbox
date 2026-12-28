@@ -1,0 +1,2 @@
+逐帧 PNG 16 位共 720 张，每镜一个 zip，见本仓库 Releases（v1.0）。
+在项目根目录解压，即得到 04_render/Sxx_镜头名/Sxx_帧号.png。
