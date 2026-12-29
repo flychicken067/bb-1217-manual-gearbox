@@ -3737,8 +3737,8 @@
   },
   {
    "path": "04_render/说明.txt",
-   "bytes": 164,
-   "sha256": "769e80cdf6f1119e347fb961734fce7ccee02ea5e9dcec58067d2d4a5f5dea7f"
+   "bytes": 192,
+   "sha256": "a280d0d6f7d6502de97900b71b3cdab7e8029d9992c6a509ae939f303b6a9482"
   },
   {
    "path": "05_edit/frames.txt",
@@ -3862,8 +3862,8 @@
   },
   {
    "path": "README.md",
-   "bytes": 699,
-   "sha256": "8a8d97371616326b12cdc3a0c712779392911893baf87564ec1bafdfa525a04e"
+   "bytes": 717,
+   "sha256": "af2c1844502e2e88a1a553f9a87665b928c44871b8ebaf61559711c76f5c2a60"
   },
   {
    "path": "revision_log.csv",
